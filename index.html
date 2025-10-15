@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrasi Sistem Jaringan</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8ff; 
+            color: #333333;
+            line-height: 1.6;
+            display: flex; 
+        }
+        
+        .sidebar {
+            width: 200px;
+            background-color: #2196f3; 
+            padding: 20px;
+            height: 100vh;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+            animation: slideIn 0.5s ease-in;
+        }
+        
+        .sidebar a {
+            display: block;
+            margin: 15px 0;
+            text-decoration: none;
+            color: #ffffff; 
+            font-weight: 600;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        
+        .sidebar a:hover {
+            background-color: #1976d2;
+            padding: 10px;
+            border-radius: 5px;
+            color: #ffffff;
+        }
+        
+        .main-content {
+            flex: 1;
+            padding: 20px;
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        header {
+            background-color: #ffffff;
+            color: #2196f3;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 2px solid #2196f3;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        section {
+            background-color: #ffffff;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            display: grid;
+            grid-template-columns: 1fr; 
+            gap: 20px;
+        }
+        
+        .profile-card {
+            display: flex;
+            align-items: center;
+            background-color: #e3f2fd; 
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #2196f3; 
+        }
+        
+        .profile-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #2196f3;
+            margin-right: 20px;
+            transition: transform 0.3s ease;
+        }
+        
+        .profile-card img:hover {
+            transform: scale(1.1);
+        }
+        
+        h2 {
+            color: #2196f3;
+            border-bottom: 1px solid #2196f3;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #2196f3;
+        }
+        
+        img.example-image {
+            max-width: 50%;
+            height: auto;
+            border: 2px solid #2196f3;
+            border-radius: 5px;
+            transition: transform 0.3s ease;
+        }
+        
+        img.example-image:hover {
+            transform: scale(1.05);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #2196f3;
+            color: #ffffff;
+            margin-top: 20px;
+            animation: fadeIn 0.5s ease-in 0.5s both;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideIn {
+            from { margin-left: -200px; }
+            to { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h3>Navigasi</h3>
+        <a href="#profil">Profil</a>
+        <a href="#materi">Materi</a>
+    </div>
+    
+    <div class="main-content">
+        <header>
+            <h1>Administrasi Sistem Jaringan</h1>
+        </header>
+        
+        <section id="profil">
+            <h2>Halaman Profil</h2>
+            <div class="profile-card">
+                <img src="dul.jpg" alt="Foto Profil">
+                <div>
+                    <p><strong>Nama:</strong> Hisyam Atalla</p>
+                    <p><strong>Hobi:</strong> Bermain Game</p>
+                    <p><strong>Cita-cita:</strong> Orang sukses</p>
+                    <p><strong>Alamat:</strong> Jl. Kramat rt 2 rw 8</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="materi">
+            <h2>Halaman Materi: Hosting dan Control Panel Hosting</h2>
+            <h3>1. Web Hosting</h3>
+            <p>Web hosting adalah layanan untuk menyimpan dan mengakses website secara online. Jenisnya meliputi Shared, VPS,Cloud dan dedicated hosting.</p>
+            <h3>2. Cara Kerja Hosting</h3>
+            <ul>
+                <li>1. Daftar domain (nama situs, e.g., www.example.com) dan hosting.</li>
+                <li>2. Upload file via FTP atau file manager.</li>
+                <il>3. Konfigurasi DNS agar domain mengarah ke server hosting.</il>
+                <li>4. Server menangani request HTTP dari browser pengguna, mengirimkan konten. Uptime biasanya 99.9%, dengan SSL untuk enkripsi HTTPS.</li>
+            </ul>
+            <img class="example-image" src="wh.png" alt="Contoh Web Hosting">
+            
+            <h3>3. Control Panel Hosting</h3>
+            <p>Control panel hosting adalah dashboard untuk mengelola website, seperti cPanel, yang memungkinkan upload file dan pengaturan email.</p>
+            <h3>Jenis-Jenis Control Panel:</h3>
+                        <ul>
+                            <li><strong>cPanel:</strong> Paling populer (80% market share), user-friendly dengan ikon grafis. Gratis untuk shared hosting, berbayar untuk VPS/dedicated.</li>
+                            <li><strong>Plesk:</strong> Mirip cPanel tapi lebih fokus pada Windows/Linux, bagus untuk developer dengan fitur Git integration dan auto-scaling.</li>
+                            <li><strong>DirectAdmin:</strong> Lebih ringan dan murah, cocok untuk reseller hosting.</li>
+                            <li><strong>Webmin atau ISPConfig:</strong> Open-source, gratis, tapi kurang intuitif untuk pemula.</li>
+                        </ul>
+            <img class="example-image" src="contoh1.png" alt="Contoh Control Panel Hosting">
+        </section>
+        
+        <footer>
+            <p>&copy; 2025 Administrasi Sistem Jaringan.</p>
+        </footer>
+    </div>
+</body>
+</html>
